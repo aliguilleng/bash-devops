@@ -1,0 +1,7 @@
+# Archivos sensibles
+.my.cnf
+*.log
+*.sql.gz
+
+# Archivos temporales
+*.tmp

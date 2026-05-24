@@ -1,0 +1,9 @@
+[17:51:31] === INICIO DE DEPLOY ===
+[17:51:31] Proyecto:  mi-app
+[17:51:31] Ambiente:  produccion
+[17:51:31] Haciendo backup de mi-app...
+[17:51:32] Backup completado
+[17:51:32] Desplegando mi-app en produccion...
+[17:51:33] Deploy completado
+[17:51:33] === DEPLOY EXITOSO ===
+[17:51:33] Log guardado en: deploy_2026-05-10_17-51-31.log
